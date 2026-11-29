@@ -44,10 +44,20 @@ behavior, observed experience, research findings, and unprobed guidance are not
 presented as if they were the same thing.
 
 > [!NOTE]
-> **Status: early alpha.** Ops Pack is at **Early alpha (`v0.6.2`)**; Design Pack
-> is at `0.2.0`; Planning Pack is at `0.1.1`; Security Pack is at `0.1.0`. Rules change as real sessions expose misses, and the
-> packs are [measured against their own doctrine](evidence/ops-pack-evaluation.md)
-> — honest null results included. Issues and PRs with concrete failure cases are welcome.
+> **Status: early alpha.** Ops Pack is **`v0.7.0` (starter positioning)**; tag
+> **`ops-pack-v0.6.2`** marks the prior “ten equal-weight skills” docs. Design Pack
+> is at `0.2.0`; Planning Pack is at `0.1.1`; Security Pack is at `0.1.0`.
+> [July 2026 eval](evidence/ops-pack-evaluation.md): **no measurable outcome lift**
+> on frontier models at max effort; value is **executable gates + process discipline**,
+> not a score boost. Weak tier showed one discriminating cell (`skill-authoring` §6 —
+> see [PR1 record](evidence/PR1-starter-bundle-2026-11.md)). Issues and PRs with
+> concrete failure cases are welcome.
+
+> [!TIP]
+> **Starter bundle (recommended):** load only `ground-truth-gates`, `operational-rigor`,
+> and `delegation-and-review` unless a task names another skill. The plugin still ships
+> extended skills for explicit use; full operator doctrine may live in a private
+> [claude-rulebook](https://github.com/firaen22/claude-rulebook) — not mirrored here.
 
 **At a glance**
 
@@ -129,20 +139,32 @@ occupies context until triggered.
 
 ## `ops-pack`: the discipline skills
 
+### Starter (default recommendation)
+
 | Skill | What it does |
 |---|---|
-| `operational-rigor` | Execution discipline: task contract, action gating, verify-by-execution, honest completion |
-| `delegation-and-review` | Delegation, two-critic review, escalation ladder, long-task handoff, injection defense |
 | `ground-truth-gates` | Executable verification gates (golden / replay / project); ships a runnable `template/` |
-| `skill-authoring` | Executable-rule format for weaker models; provenance, decay, memory architecture |
-| `security-architect` | Practical security for a non-expert owner: auth, secrets, web/backend/DB, untrusted ingestion |
-| `product-roadmap` | Product-owner lens: evidence before opinion, Now/Next/Later, milestones, task split |
-| `personal-goal-planning` | Coach-style tiered personal / career goals with a weekly review loop |
-| `domain-evidence-discipline` | Evidence discipline for non-code deliverables (marketing / research / data / ops) |
-| `skill-vetting` | Vet a third-party skill / plugin / hook for trojan patterns before it runs |
-| `cross-model-review` | Adversarial review from a *different model family* before a load-bearing merge |
+| `operational-rigor` | Execution discipline: task contract, action gating, verify-by-execution, honest completion |
+| `delegation-and-review` | Delegation packet, output contract, two-critic review, escalation, handoff, injection defense |
 
-<p><img alt="Ops Pack version v0.6.2" src="https://img.shields.io/badge/version-v0.6.2-orange.svg"></p>
+### Extended (same plugin; load when the task requires it)
+
+| Skill | What it does |
+|---|---|
+| `cross-model-review` | Cross-family review before load-bearing merges (optional profile) |
+| `skill-authoring` | Maintainer skill: executable-rule format, provenance, decay |
+| `skill-vetting` | Maintainer skill: vet third-party skills/plugins/hooks |
+| `domain-evidence-discipline` | Evidence discipline for non-code deliverables |
+
+### Legacy copies (prefer other packs; still shipped in this plugin)
+
+| Skill | What it does |
+|---|---|
+| `security-architect` | **Deprecated in ops starter** — prefer `security-pack` |
+| `product-roadmap` | **Deprecated in ops starter** — prefer `planning-pack` |
+| `personal-goal-planning` | **Deprecated in ops starter** — prefer `planning-pack` |
+
+<p><img alt="Ops Pack version v0.7.0" src="https://img.shields.io/badge/version-v0.7.0-orange.svg"></p>
 
 **The discipline lineage** — the ten highest-leverage principles, what was
 deliberately dropped, how skills and agents actually get invoked, and how the

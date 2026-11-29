@@ -1,8 +1,8 @@
 {
   "name": "ops-pack",
   "displayName": "Ops Pack",
-  "description": "Ten agent-discipline skills for daily-driver Claude models: operational-rigor, delegation-and-review, ground-truth-gates, cross-model-review, skill-authoring, security-architect, product-roadmap, personal-goal-planning, domain-evidence-discipline, skill-vetting. Few dense rules, executable gates over long prose; measured against its own doctrine, nulls included. The repo's hooks are NOT registered or enabled by this plugin - they change harness behavior and need per-user consent; see the README's hooks section for manual install.",
-  "version": "0.6.2",
+  "description": "Ops discipline plugin: starter trio ground-truth-gates, operational-rigor, delegation-and-review (recommended daily load) plus extended skills (cross-model-review, skill-authoring, skill-vetting, domain-evidence-discipline; legacy copies of planning/security skills). Executable gates over long prose; July 2026 eval found no measurable outcome lift on frontier models at max effort — see evidence/ops-pack-evaluation.md. Hooks are NOT registered by this plugin (manual install).",
+  "version": "0.7.0",
   "author": {
     "name": "F-e-u-e-r"
   },
