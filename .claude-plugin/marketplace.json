@@ -13,8 +13,8 @@
       "name": "ops-pack",
       "displayName": "Ops Pack",
       "source": "./ops-pack",
-      "description": "Ten agent-discipline skills: operational-rigor, delegation-and-review, ground-truth-gates, cross-model-review, skill-authoring, security-architect, product-roadmap, personal-goal-planning, domain-evidence-discipline, skill-vetting. Hooks stay manual-install by design (per-user consent).",
-      "version": "0.6.2",
+      "description": "Ops discipline plugin v0.7.0: starter trio plus extended/maintainer skills; no measurable outcome lift on frontier models at max effort (July 2026 eval); hooks manual-install. See evidence/PR1-starter-bundle-2026-11.md.",
+      "version": "0.7.0",
       "author": {
         "name": "F-e-u-e-r"
       }

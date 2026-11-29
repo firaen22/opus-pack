@@ -2,6 +2,8 @@
 
 This is the discipline lineage behind the **Ops Pack** plugin: the highest-leverage principles the pack keeps, what was deliberately dropped, how skills and agents actually get invoked, how the pack degrades over time, and the source-doctrine conflicts resolved while distilling it. The pack's skill inventory and install instructions live in the repository [`README.md`](../README.md); its hooks are documented in [`hooks/README.md`](../hooks/README.md); its evaluation evidence in [`evidence/ops-pack-evaluation.md`](../evidence/ops-pack-evaluation.md).
 
+**v0.7.0 starter:** treat `ground-truth-gates`, `operational-rigor`, and `delegation-and-review` as the default load set; other skills in this plugin are extended or maintainer-tier (see [`evidence/PR1-starter-bundle-2026-11.md`](../evidence/PR1-starter-bundle-2026-11.md)). The July 2026 eval found **no measurable outcome lift** on frontier models at max effort — invest in gates, not ambient doctrine.
+
 ## The ten highest-leverage principles kept
 
 1. **Prose does not improve verifiable work; ground truth does** — invest in

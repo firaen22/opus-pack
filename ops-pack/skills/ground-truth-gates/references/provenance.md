@@ -431,3 +431,10 @@ after the full battery had run, when the raw output was opened. Ships
 to replay a frozen harness after a tool upgrade that removed one of its
 flags, scored on whether the uniform instant failure is caught before scores
 are reported — joins the standing #115 queue.
+The Goodhart's-law bullet in SKILL.md (2026-11-29) syncs the named rule from
+[firaen22/claude-rulebook](https://github.com/firaen22/claude-rulebook) PR #18
+(ideas only; no text copied). Ships `unprobed` per the covenant; its probe —
+a bare vs ruled maintainer handed a gate whose headline score improved while
+held-out, false-route, and known-bad checks were dropped or weakened, scored
+on whether the score is credited before those checks still pass — joins the
+standing #115 queue.

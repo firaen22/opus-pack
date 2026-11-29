@@ -25,7 +25,7 @@ skill,而非保存當初那些完整的對話、工作流程或來源素材。
 
 | Pack | 領域 | Skill 數 | 版本 |
 |---|---|---:|---:|
-| **Ops Pack** | 執行治理——rigor、委派、驗證、證據、審查 | 10 | 0.6.2 |
+| **Ops Pack** | 執行治理——rigor、委派、驗證、證據、審查 | 10 | 0.7.0 |
 | **Planning Pack** | 可執行的規劃契約與對齊(Planning ↔ Ops) | 2 | 0.1.1 |
 | **Design Pack** | UI/UX、動效與設計審查 | 3 | 0.2.0 |
 | **Security Pack** | 安全——持久、分級、可驗證的 security-assessment record | 1 | 0.1.0 |
@@ -40,10 +40,20 @@ skill,而非保存當初那些完整的對話、工作流程或來源素材。
 被當成同一回事呈現。
 
 > [!NOTE]
-> **狀態:早期 alpha。** Ops Pack 處於 **早期 alpha(`v0.6.2`)**;Design Pack 為 `0.2.0`;Planning Pack 為 `0.1.1`;
-> Security Pack 為 `0.1.0`。規則會隨真實 session 暴露的缺口調整,而且這些 pack
+> **狀態:早期 alpha。** Ops Pack 處於 **早期 alpha(`v0.7.0`)**(starter 定位);標籤
+> **`ops-pack-v0.6.2`** 標記先前「十項 skill 等權」的文件。Design Pack 為 `0.2.0`;Planning Pack 為 `0.1.1`;
+> Security Pack 為 `0.1.0`。[2026 年 7 月評測](evidence/ops-pack-evaluation.md):在 frontier 模型全力下**未測得可量化的結果提升**;
+> 價值在**可執行的闘門與流程紀律**,而非分數加成。弱層有一個具辨別力的 cell(`skill-authoring` §6——見
+> [PR1 紀錄](evidence/PR1-starter-bundle-2026-11.md))。規則會隨真實 session 暴露的缺口調整,而且這些 pack
 > 用它們自己的教條[檢驗自己](evidence/ops-pack-evaluation.md)——包含誠實的 null result。
 > 歡迎用具體失敗案例開 issue 或 PR。
+
+> [!TIP]
+> **Starter 組合(僅文件預設):** 日常建議載入 `ground-truth-gates`、`operational-rigor`、`delegation-and-review`,
+> 除非任務點名其他 skill。**`ops-pack` 仍出貨全部十個 skill 目錄**
+> (v0.7.0 未移除任何 skill——僅改變建議載入組合)。
+> 已有完整 harness 的維運者,可把公開的
+> [claude-rulebook](https://github.com/firaen22/claude-rulebook) 當作 canonical 教條——本 pack 未鏡像該來源。
 
 **一覽**
 
@@ -115,20 +125,32 @@ mkdir -p ~/.claude/skills && cp -R design-pack/skills/* ~/.claude/skills/
 
 ## `ops-pack`:紀律 skill
 
+### Starter(建議預設)
+
 | Skill | 用途 |
 |---|---|
+| `ground-truth-gates` | 可執行的驗證闘門（golden / replay / project）；含可直接跑的 `template/` |
 | `operational-rigor` | 執行紀律：任務契約、行動闘門、以執行驗證、誠實完工 |
 | `delegation-and-review` | 委派、雙評審審査、升級階梯、長任務交接、injection 防護 |
-| `ground-truth-gates` | 可執行的驗證闘門（golden / replay / project）；含可直接跑的 `template/` |
-| `skill-authoring` | 弱模型可執行的規則格式；provenance、衰變、記憶架構 |
-| `security-architect` | 非資安專家用的實用安全：auth、secret、web/backend/DB、不可信投稿接收 |
-| `product-roadmap` | Product owner 視角：證據先於意見、Now/Next/Later、milestone、任務三分 |
-| `personal-goal-planning` | 教練式三層個人 / 職涯目標，含每週檢討迴圈 |
-| `domain-evidence-discipline` | 非程式交付物的證據紀律（行銷/研究/資料/營運） |
-| `skill-vetting` | 第三方 skill / plugin / hook 執行前先掃 trojan |
-| `cross-model-review` | load-bearing merge 前找**不同模型家族**做對抗審査 |
 
-<p><img alt="Ops Pack version v0.6.2" src="https://img.shields.io/badge/version-v0.6.2-orange.svg"></p>
+### Extended(同一 plugin;任務需要時再載入)
+
+| Skill | 用途 |
+|---|---|
+| `cross-model-review` | load-bearing merge 前找**不同模型家族**做對抗審査 |
+| `skill-authoring` | 弱模型可執行的規則格式；provenance、衰變、記憶架構 |
+| `skill-vetting` | 第三方 skill / plugin / hook 執行前先掃 trojan |
+| `domain-evidence-discipline` | 非程式交付物的證據紀律（行銷/研究/資料/營運） |
+
+### 不在 starter(仍僅在 ops-pack;後續 PR 可能搬移)
+
+| Skill | 用途 |
+|---|---|
+| `security-architect` | 不在 starter 三項——目前仍只在此,待後續 pack PR 搬移 |
+| `product-roadmap` | 不在 starter 三項——仍只在此(`planning-pack` 為不同 skill) |
+| `personal-goal-planning` | 不在 starter 三項——仍只在此(`planning-pack` 為不同 skill) |
+
+<p><img alt="Ops Pack version v0.7.0" src="https://img.shields.io/badge/version-v0.7.0-orange.svg"></p>
 
 **紀律血統**——十條最高槓桿原則、刻意捨棄了什麼、skill 與 agent 實際如何被叫用、本包如何退化——收錄於 [`ops-pack/README.md`](ops-pack/README.md)（英文）。給硬性強制的選配 repo 層級 hooks 見 [`hooks/README.md`](hooks/README.md)；評測證據見 [`evidence/ops-pack-evaluation.md`](evidence/ops-pack-evaluation.md)。
 
