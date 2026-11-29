@@ -54,9 +54,11 @@ presented as if they were the same thing.
 > concrete failure cases are welcome.
 
 > [!TIP]
-> **Starter bundle (recommended):** load only `ground-truth-gates`, `operational-rigor`,
-> and `delegation-and-review` unless a task names another skill. The plugin still ships
-> extended skills for explicit use; full operator doctrine may live in a private
+> **Starter bundle (documentation default only):** for daily work, load
+> `ground-truth-gates`, `operational-rigor`, and `delegation-and-review` unless a
+> task names another skill. **All ten skill directories still ship** in `ops-pack`
+> (nothing removed in v0.7.0 — only which skills we recommend loading changed).
+> Full operator doctrine may live in a private
 > [claude-rulebook](https://github.com/firaen22/claude-rulebook) — not mirrored here.
 
 **At a glance**
