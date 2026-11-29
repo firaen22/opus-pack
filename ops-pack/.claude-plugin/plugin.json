@@ -1,7 +1,7 @@
 {
   "name": "ops-pack",
   "displayName": "Ops Pack",
-  "description": "Ops discipline plugin: starter trio ground-truth-gates, operational-rigor, delegation-and-review (recommended daily load) plus extended skills (cross-model-review, skill-authoring, skill-vetting, domain-evidence-discipline; legacy copies of planning/security skills). Executable gates over long prose; July 2026 eval found no measurable outcome lift on frontier models at max effort — see evidence/ops-pack-evaluation.md. Hooks are NOT registered by this plugin (manual install).",
+  "description": "Ops discipline plugin: starter trio ground-truth-gates, operational-rigor, delegation-and-review (recommended daily load) plus extended skills (cross-model-review, skill-authoring, skill-vetting, domain-evidence-discipline; security-architect, product-roadmap, personal-goal-planning still only here, not in starter). Executable gates over long prose; July 2026 eval found no measurable outcome lift on frontier models at max effort — see evidence/ops-pack-evaluation.md. Hooks are NOT registered by this plugin (manual install).",
   "version": "0.7.0",
   "author": {
     "name": "F-e-u-e-r"

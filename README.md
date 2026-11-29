@@ -27,7 +27,7 @@ Four packs ship today — **16 skills in total**:
 
 | Pack | Focus | Skills | Version |
 |---|---|---:|---:|
-| **Ops Pack** | Execution governance — rigor, delegation, verification, evidence, review | 10 | 0.6.2 |
+| **Ops Pack** | Execution governance — rigor, delegation, verification, evidence, review | 10 | 0.7.0 |
 | **Planning Pack** | Executable planning contracts and reconciliation (Planning ↔ Ops) | 2 | 0.1.1 |
 | **Design Pack** | UI/UX, motion, and design review | 3 | 0.2.0 |
 | **Security Pack** | Security evidence records — invariants, verification obligations, finding states, residual risk | 1 | 0.1.0 |
@@ -44,7 +44,8 @@ behavior, observed experience, research findings, and unprobed guidance are not
 presented as if they were the same thing.
 
 > [!NOTE]
-> **Status: early alpha.** Ops Pack is **`v0.7.0` (starter positioning)**; tag
+> **Status: early alpha.** Ops Pack is at **Early alpha (`v0.7.0`)** (starter
+> positioning); tag
 > **`ops-pack-v0.6.2`** marks the prior “ten equal-weight skills” docs. Design Pack
 > is at `0.2.0`; Planning Pack is at `0.1.1`; Security Pack is at `0.1.0`.
 > [July 2026 eval](evidence/ops-pack-evaluation.md): **no measurable outcome lift**
@@ -58,8 +59,9 @@ presented as if they were the same thing.
 > `ground-truth-gates`, `operational-rigor`, and `delegation-and-review` unless a
 > task names another skill. **All ten skill directories still ship** in `ops-pack`
 > (nothing removed in v0.7.0 — only which skills we recommend loading changed).
-> Full operator doctrine may live in a private
-> [claude-rulebook](https://github.com/firaen22/claude-rulebook) — not mirrored here.
+> Operators with a full harness may use the public
+> [claude-rulebook](https://github.com/firaen22/claude-rulebook) as canonical doctrine —
+> not mirrored in this pack.
 
 **At a glance**
 
@@ -158,13 +160,13 @@ occupies context until triggered.
 | `skill-vetting` | Maintainer skill: vet third-party skills/plugins/hooks |
 | `domain-evidence-discipline` | Evidence discipline for non-code deliverables |
 
-### Legacy copies (prefer other packs; still shipped in this plugin)
+### Not in starter (still only in ops-pack; may move in a later PR)
 
 | Skill | What it does |
 |---|---|
-| `security-architect` | **Deprecated in ops starter** — prefer `security-pack` |
-| `product-roadmap` | **Deprecated in ops starter** — prefer `planning-pack` |
-| `personal-goal-planning` | **Deprecated in ops starter** — prefer `planning-pack` |
+| `security-architect` | Not in the starter trio — still only here until a later pack PR moves it |
+| `product-roadmap` | Not in the starter trio — still only here (`planning-pack` has different skills) |
+| `personal-goal-planning` | Not in the starter trio — still only here (`planning-pack` has different skills) |
 
 <p><img alt="Ops Pack version v0.7.0" src="https://img.shields.io/badge/version-v0.7.0-orange.svg"></p>
 

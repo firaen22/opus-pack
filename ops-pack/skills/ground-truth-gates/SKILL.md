@@ -82,7 +82,8 @@ These rules make the golden gate earn its keep:
 - **Goodhart's law** — when a gate score becomes what you optimize against,
   a better number is not evidence of a better system until the same change
   still passes a held-out slice, false-route checks still hard-fail, and a
-  known-bad input still fails the gate.
+  known-bad input still fails the gate. (`unprobed` — named rule synced from
+  claude-rulebook PR #18; see Provenance.)
 
 The golden runner doubles as an experiment grader: pre-register expected
 outputs as cases before any runs, then grade with code, not impressions —
